@@ -4,7 +4,7 @@ plugins:
   - rubocop-minitest
 
 AllCops:
-  TargetRubyVersion: 4.0
+  TargetRubyVersion: 4.1
   NewCops: enable
   SuggestExtensions: false
   # This configuration should be kept in sync with `config/bootsnap.rb`

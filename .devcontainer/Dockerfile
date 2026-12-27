@@ -1,5 +1,5 @@
 # Make sure RUBY_VERSION matches the Ruby version in .ruby-version
-ARG RUBY_VERSION=4.0.10
+ARG RUBY_VERSION=4.1.0
 FROM docker.io/library/ruby:$RUBY_VERSION-trixie
 
 # The Docker Hub ruby image only has root. Create the vscode user the dev container
